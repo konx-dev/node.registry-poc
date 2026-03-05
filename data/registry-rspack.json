@@ -1,0 +1,33 @@
+{
+  "registry_type": "rspack",
+  "modules": {
+    "weather-1": {
+      "name": "Weather",
+      "url": "http://localhost:3001/remoteEntry.js",
+      "scope": "mfe_weather",
+      "module": "./Widget",
+      "enabled": true
+    },
+    "alpha-1": {
+      "name": "Alpha",
+      "url": "http://localhost:3001/remoteEntry.js",
+      "scope": "mfe_alpha",
+      "module": "./Widget",
+      "enabled": false
+    },
+    "bravo-1": {
+      "name": "Bravo",
+      "url": "http://localhost:3001/remoteEntry.js",
+      "scope": "mfe_bravo",
+      "module": "./Widget",
+      "enabled": false
+    },
+    "charlie-1": {
+      "name": "Charlie",
+      "url": "http://localhost:3001/remoteEntry.js",
+      "scope": "mfe_charlie",
+      "module": "./Widget",
+      "enabled": false
+    }
+  }
+}
